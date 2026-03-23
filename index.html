@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        /* PAGE BACKGROUND */
+        body {
+            background: url("https://applescoop.org/image/wallpapers/mac/neon-sunset-pink-sunset-digital-artwork-creative-unique-8k-ultra-hd-ultra-hd-computer-desktop-image-screensavers-wallpapers-backgrounds-backdrops-display-image-theme-4k-mac-and-pc-15-03-2025-1742078914-hd-wallpaper.jpg");
+            background-size: cover;
+            font-family: Arial;
+        }
+
+        /* CARD */
+        .register-card {
+            width: 380px;
+            margin: 100px auto;
+            padding: 35px;
+            background: white;
+            border-radius: 18px;
+            box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.25);
+            text-align: center;
+        }
+
+        /* HEADINGS */
+        .subtitle {
+            font-size: 14px;
+            color: gray;
+            margin-bottom: 25px;
+        }
+
+        /* INPUT FIELDS */
+        input[type="text"],
+        input[type="email"],
+        input[type="password"] {
+            width: 92%;
+            padding: 12px;
+            margin: 8px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            font-size: 15px;
+        }
+
+        /* TERMS ROW */
+        .terms {
+            width: 92%;
+            margin: auto;
+            text-align: left;
+            font-size: 14px;
+        }
+
+        .terms input {
+            transform: scale(1.3);
+            margin-right: 6px;
+        }
+
+        /* BUTTON */
+        .create-btn {
+            width: 95%;
+            padding: 12px;
+            margin-top: 15px;
+            background: #28a745;
+            color: white;
+            border: none;
+            border-radius: 25px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .create-btn:hover {
+            background: #1e7e34;
+        }
+
+        /* DIVIDER */
+        .divider {
+            margin: 25px 0;
+            opacity: 0.5;
+        }
+
+        /* SOCIAL BUTTONS */
+        .social-buttons button {
+            width: 45%;
+            padding: 10px;
+            margin: 5px;
+            border: none;
+            border-radius: 25px;
+            background: #f1f1f1;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .social-buttons button:hover {
+            background: #e2e2e2;
+        }
+
+        /* LINKS */
+        a {
+            text-decoration: none;
+            color: #28a745;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+    <form action="./login.html">
+        <div class="register-card">
+            <h2>Create your account ✨</h2>
+            <p class="subtitle">Start your journey with us</p> <input type="text" placeholder="First Name" required>
+            <input type="text" placeholder="Last Name" required> <input type="email" placeholder="Email Address"
+                required> <input type="password" placeholder="Password" required>
+            <input type="password" placeholder="Confirm Password" required>
+            <div class="terms"> <input type="checkbox" required> I agree to the <a href="terms.html">Terms &
+                    Conditions</a> </div>
+            <button class="create-btn"> Create Account </button>
+
+            <hr class="divider">
+            <div class="social-buttons"> <button> <i class="fa-brands fa-google"></i> Google </button> <button> <i
+                        class="fa-brands fa-apple"></i> Apple </button> </div> <br> Already have an account? <a
+                href="./login.html">Login</a>
+        </div>
+    </form>
+</body>
+
+</html>
